@@ -1,0 +1,16 @@
+{
+  "name": "invoice-jp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Validates Japanese qualified invoices (適格請求書) — per-rate tax rounding, 登録番号 check digits, reduced-rate marking, the 経過措置 schedule, and 電子帳簿保存法 storage requirements.",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "check": "node src/cli.mjs check fixtures/valid.json fixtures/rounded-per-line.json fixtures/unmarked-reduced.json fixtures/missing-items.json fixtures/bad-registration.json fixtures/simplified-retail.json",
+    "rounding": "node src/cli.mjs rounding fixtures/rounded-per-line.json",
+    "storage": "node src/cli.mjs storage",
+    "schedule": "node src/cli.mjs schedule",
+    "test": "node scripts/test.mjs"
+  }
+}

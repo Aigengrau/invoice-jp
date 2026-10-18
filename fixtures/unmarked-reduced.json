@@ -1,0 +1,17 @@
+{
+  "_note": "Mixes 8% and 10% but does not mark the reduced-rate lines on the document. Subtotals are correct, which is why this passes most internal reviews — and it still is not a qualified invoice, so the recipient loses their credit.",
+  "invoice_number": "INV-2026-0420",
+  "date": "2026-10-18",
+  "trade": "wholesale",
+  "issuer": { "name": "株式会社サンプル商事", "registration": "T7000012050002" },
+  "recipient": { "name": "合同会社テスト" },
+  "lines": [
+    { "description": "事務用コピー用紙 A4", "quantity": 20, "unit_price": 450, "rate_category": "standard" },
+    { "description": "来客用菓子", "quantity": 12, "unit_price": 380, "rate_category": "reduced" }
+  ],
+  "tax_by_rate": [
+    { "rate_category": "standard", "rate": 0.10, "net": 9000, "tax": 900 },
+    { "rate_category": "reduced", "rate": 0.08, "net": 4560, "tax": 364 }
+  ],
+  "total": 14824
+}

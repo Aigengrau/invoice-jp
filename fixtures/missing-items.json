@@ -1,0 +1,14 @@
+{
+  "_note": "No recipient, no applied rate on the breakdown, and a full-width registration number straight out of Excel. Three of the six required items fail.",
+  "invoice_number": "INV-2026-0422",
+  "date": "2026/10/18",
+  "trade": "wholesale",
+  "issuer": { "name": "株式会社サンプル商事", "registration": "Ｔ７００００１２０５０００２" },
+  "lines": [
+    { "description": "作業委託費", "quantity": 1, "unit_price": 150000, "rate_category": "standard" }
+  ],
+  "tax_by_rate": [
+    { "rate_category": "standard", "net": 150000 }
+  ],
+  "total": 165000
+}

@@ -1,0 +1,18 @@
+{
+  "_note": "A 適格簡易請求書 from a shop: no recipient name, and the breakdown gives the tax amount without restating the rate. Both are permitted for retail.",
+  "invoice_number": "R-88431",
+  "date": "2026-10-18",
+  "simplified": true,
+  "trade": "retail",
+  "issuer": { "name": "サンプルストア 渋谷店", "registration": "T7000012050002" },
+  "reduced_rate_legend": "※ は軽減税率(8%)対象",
+  "lines": [
+    { "description": "弁当 ※", "quantity": 2, "unit_price": 680, "rate_category": "reduced", "reduced_rate_mark": "※" },
+    { "description": "レジ袋", "quantity": 1, "unit_price": 5, "rate_category": "standard" }
+  ],
+  "tax_by_rate": [
+    { "rate_category": "standard", "tax": 0 },
+    { "rate_category": "reduced", "tax": 108 }
+  ],
+  "total": 1473
+}

@@ -1,0 +1,15 @@
+{
+  "_note": "Registration number with a transposed digit: T7000012050020 instead of T7000012050002. Correct format, wrong check digit — caught locally, with no lookup call.",
+  "invoice_number": "INV-2026-0421",
+  "date": "2026-10-18",
+  "trade": "wholesale",
+  "issuer": { "name": "株式会社サンプル商事", "registration": "T7000012050020" },
+  "recipient": { "name": "合同会社テスト" },
+  "lines": [
+    { "description": "事務用コピー用紙 A4", "quantity": 10, "unit_price": 450, "rate_category": "standard" }
+  ],
+  "tax_by_rate": [
+    { "rate_category": "standard", "rate": 0.10, "net": 4500, "tax": 450 }
+  ],
+  "total": 4950
+}

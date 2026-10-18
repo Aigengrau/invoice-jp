@@ -1,0 +1,24 @@
+{
+  "_note": "A correct 適格請求書 mixing 8% and 10% lines. Tax is rounded once per rate, and the reduced-rate lines carry a mark with a legend.",
+  "invoice_number": "INV-2026-0418",
+  "date": "2026-10-18",
+  "trade": "wholesale",
+  "issuer": {
+    "name": "株式会社サンプル商事",
+    "registration": "T7000012050002",
+    "address": "東京都千代田区1-1-1"
+  },
+  "recipient": { "name": "合同会社テスト" },
+  "reduced_rate_legend": "※ は軽減税率(8%)対象",
+  "lines": [
+    { "description": "事務用コピー用紙 A4", "quantity": 20, "unit_price": 450, "rate_category": "standard" },
+    { "description": "デスクランプ", "quantity": 3, "unit_price": 3990, "rate_category": "standard" },
+    { "description": "来客用ミネラルウォーター ※", "quantity": 48, "unit_price": 105, "rate_category": "reduced", "reduced_rate_mark": "※" },
+    { "description": "来客用菓子 ※", "quantity": 12, "unit_price": 380, "rate_category": "reduced", "reduced_rate_mark": "※" }
+  ],
+  "tax_by_rate": [
+    { "rate_category": "standard", "rate": 0.10, "net": 20970, "tax": 2097 },
+    { "rate_category": "reduced", "rate": 0.08, "net": 9600, "tax": 768 }
+  ],
+  "total": 33435
+}

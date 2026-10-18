@@ -1,0 +1,26 @@
+{
+  "_note": "THE DEFECT THIS LIBRARY EXISTS FOR. Nine standard-rate lines, each 2 units at 999 yen. Each line nets 1,998, whose tax is 199.8 floored to 199; nine of those is 1,791. Rounded once per rate on the 17,982 subtotal it is 1,798. Seven yen. Both figures look right on the page; only one is permitted. The declared total carries the same error through, which is what makes this hard to spot downstream: the invoice is internally consistent and still wrong.",
+  "invoice_number": "INV-2026-0419",
+  "date": "2026-10-18",
+  "trade": "wholesale",
+  "issuer": {
+    "name": "株式会社サンプル商事",
+    "registration": "T7000012050002"
+  },
+  "recipient": { "name": "合同会社テスト" },
+  "lines": [
+    { "description": "トナーカートリッジ 黒", "quantity": 2, "unit_price": 999, "rate_category": "standard" },
+    { "description": "トナーカートリッジ 青", "quantity": 2, "unit_price": 999, "rate_category": "standard" },
+    { "description": "トナーカートリッジ 赤", "quantity": 2, "unit_price": 999, "rate_category": "standard" },
+    { "description": "トナーカートリッジ 黄", "quantity": 2, "unit_price": 999, "rate_category": "standard" },
+    { "description": "クリアファイル 100枚", "quantity": 2, "unit_price": 999, "rate_category": "standard" },
+    { "description": "ボールペン 黒 10本", "quantity": 2, "unit_price": 999, "rate_category": "standard" },
+    { "description": "付箋 大 20冊", "quantity": 2, "unit_price": 999, "rate_category": "standard" },
+    { "description": "封筒 長3 100枚", "quantity": 2, "unit_price": 999, "rate_category": "standard" },
+    { "description": "電池 単4 20本", "quantity": 2, "unit_price": 999, "rate_category": "standard" }
+  ],
+  "tax_by_rate": [
+    { "rate_category": "standard", "rate": 0.10, "net": 17982, "tax": 1791 }
+  ],
+  "total": 19773
+}
